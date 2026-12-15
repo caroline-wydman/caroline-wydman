@@ -1,0 +1,17 @@
+---
+title: "Written Work"
+---
+
+::: {style="font-size: 1.5em;"}
+**Research Papers:**
+
+- [Hive Health Matters: Assessing Bee Fences and Pheromone Blends for Elephant Crop Raiding Mitigation](https://drive.google.com/file/d/YOUR_FILE_ID/view){target="_blank"}
+
+**Project Proposals:**
+
+- [Grant Proposal: GIS-Informed Planting of Prairie Plants to Mitigate Soil Erosion and Runoff](https://docs.google.com/document/d/1Fy0N5ikA00A-5RHGDPz3K12Kw59kuOL-/edit?usp=drive_link&ouid=108873118557894019788&rtpof=true&sd=true)
+:::
+
+![]()
+
+![Tallgrass Prairie Center. (2025, December 11). Prairie dropseed (Sporobolus heterolepis). In Native seed production manual: Species production guides, warm season grasses. University of Northern Iowa.](www/CopyOfPrairie_Dropseed.jpg){fig-align="center"}

@@ -1,10 +1,17 @@
 [
   {
+    "objectID": "WrittenWork.html",
+    "href": "WrittenWork.html",
+    "title": "Written Work",
+    "section": "",
+    "text": "Research Papers:\n\nHive Health Matters: Assessing Bee Fences and Pheromone Blends for Elephant Crop Raiding Mitigation\n\nProject Proposals:\n\nGrant Proposal: GIS-Informed Planting of Prairie Plants to Mitigate Soil Erosion and Runoff\n\n\n\n\n\n\nTallgrass Prairie Center. (2025, December 11). Prairie dropseed (Sporobolus heterolepis). In Native seed production manual: Species production guides, warm season grasses. University of Northern Iowa."
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "caroline-wydman",
+    "title": "Caroline Wydman",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
+    "text": "Welcome to my personal webpage! My name is Caroline Wydman and I am an aspiring professional in the field of environmental science.\nI am interested in the spatial exploration and composition of ecosystems, especially when focusing on sustainable food production. I aspire to integrate my understanding of natural sciences, conservation approaches, technical skills, and socioeconomic issues to solve problems and change communities for the better– whether that is through consulting or project management.\nIn my free time I like to watercolor, try new teas, and hike. Please feel free to take a look at my other projects and to contact me for any inquiries.\n\n\n\nPlanting Cover Crops and Green Manure on Degraded Soil"
   },
   {
     "objectID": "about.html",
@@ -12,5 +19,19 @@
     "title": "About",
     "section": "",
     "text": "About this site\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "Experience.html",
+    "href": "Experience.html",
+    "title": "Experience",
+    "section": "",
+    "text": "Assistant to the Executive Director | Remineralize the Earth Northampton, Massachusetts | 09/2025 -03/2026\n• Managed team of 30+ worldwide and facilitated daily communication with volunteers, remineralization scientists, companies, and international coordinators through different applications like Slack and Teams. • Assisted with copywriting, editing, and proofreading articles for the RTE website, grants, legislative initiatives, and RTE education and outreach projects– resulting in 250+ unique articles for our own website.\n• Assisted with research for resources to fill databases for remineralization and global rock dust sources– resulting in 330+ database sources.\n• Led donations out of all 30 team members for 2025 Giving Tuesday campaign, raising $1000 individually in 48 hours.\nEcological Researcher | School for Field Studies & Bring the Elephant Home | Kui Buri District, Thailand | 05/2024 - 07/2025\n• Co-authored paper on systemic solutions for coexistence between growers and wildlife in Kui Buri National Park and presented findings to research group Bring the Elephant Home.\n• Hosted ecotourism workshop of 250+ in Kui Buri National Park with the World Wildlife Fund and Srinakharinwirot University, helping cultural diffusion and teaching English to the staff.\n• Manually set-up experiments and recorded data while maintaining proper standardization practices.\n• Hosted waste management workshop in Tonle Sap village, distributing waste receptacles and providing recycling education in local schools.\nPolicy Team Member | Run on Climate Burlington, Vermont | 01/2024 - 05/2024\n• Educated groups of 500+ on lobbying tactics and the importance of local climate policy.\n• Developed 25+ policy briefs to advocate for sustainable practices and inform city councilors on local needs in Evanston, IL and Burlington, VT.\n• Successfully connected different advocacy groups, spread awareness, and lobbied for House Bill 4895, which requires Illinois to implement K-12 climate change education. This passed in August 2024.\nFarm Intern | UVM Horticultural Research Complex Burlington, Vermont | 01/2024 - 05/2024\n• Promoted local agriculture initiatives through a CSA stand and development of a network for Vermont’s growers; increasing the amount of UVM’s locally sourced food from 10% to 15.5%.\n• Assisted in implementing regenerative farming practices like cover cropping, no till, and permaculture to improve soil health and crop yield.\n• Assisted in setting up research plots, collecting data, and analyzing data for various UVM professors.\n\nEducation:\n\nColorado State University | Warner College of Natural Resources | August 2026-Present\n• M.S Ecosystem Science and Sustainability\n-Concentrations in Carbon Management and Sustainable Food Systems\nUniversity of Vermont | College of Agriculture and Life Sciences | August 2021–December-2024\n• B.S Environmental Studies and Food Systems"
+  },
+  {
+    "objectID": "Technical_Projects.html",
+    "href": "Technical_Projects.html",
+    "title": "Technical Projects",
+    "section": "",
+    "text": "GHG Emissions Calculations:\n\nN2O Emissions Analysis from ARDEC\n\nExample of R Data Visualization:"
   }
 ]

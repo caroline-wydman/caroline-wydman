@@ -3,15 +3,23 @@ project:
   output-dir: docs
 
 website:
-  title: "caroline-wydman"
+  title: "Caroline Wydman"
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - Experience.qmd
+      - WrittenWork.qmd
+      - Technical_Projects.qmd
+        
+      
+      
+      
 
 format:
   html:
+    title-block-banner: "#228B22"
+    title-block-banner-color: "white" 
     theme:
       - cosmo
       - brand

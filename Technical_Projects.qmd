@@ -1,0 +1,16 @@
+---
+title: "Technical Projects"
+font-size: 3.1
+---
+
+::: {style="font-size: 1.5em;"}
+**GHG Emissions Calculations:**
+
+- [N2O Emissions Analysis from ARDEC](https://colostate-my.sharepoint.com/:x:/g/personal/cwydman_colostate_edu/IQCPv0NEUF45RbS9wz7Riv3rAR1eTdUCk-0EzJrTWnpt1og?e=nngZDC)
+
+**Example of R Data Visualization:**
+:::
+
+![](www/Fort_Collins_Weather_Code.png){fig-align="center" width="633"}
+
+![](www/larimer_occ_map.png){fig-align="center"}

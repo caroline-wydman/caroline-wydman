@@ -1,11 +1,23 @@
 ---
-title: "caroline-wydman"
+title: "Caroline Wydman" 
+image: Caroline.jpeg.jpg
+about: 
+  template: trestles
+  image-shape: rounded
+  image-width: 15em
+  links:
+    - text: LinkedIn
+      href: www.linkedin.com/in/caroline-wydman
+    - text: GitHub
+      href: https://github.com/caroline-wydman
+    - text: Email
+      href: mailto:caroline.wydman@colostate.edu
 ---
 
-This is a Quarto website.
+Welcome to my personal webpage! My name is Caroline Wydman and I am an aspiring professional in the field of environmental science.
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+I am interested in the spatial exploration and composition of ecosystems, especially when focusing on sustainable food production. I aspire to integrate my understanding of natural sciences, conservation approaches, technical skills, and socioeconomic issues to solve problems and change communities for the better– whether that is through consulting or project management.
 
-```{r}
-1 + 1
-```
+In my free time I like to watercolor, try new teas, and hike. Please feel free to take a look at my other projects and to contact me for any inquiries.
+
+![ Planting Cover Crops and Green Manure on Degraded Soil](www/SoilAmmendmentCrop.jpg)
